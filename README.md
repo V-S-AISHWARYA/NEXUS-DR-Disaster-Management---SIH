@@ -1,4 +1,4 @@
-NEXUS-DR: Landslide Early Warning & Disaster Management System
+**NEXUS-DR: Landslide Early Warning & Disaster Management System**
 
 Smart India Hackathon (SIH) 2026 Prototype
 A real-time disaster management and predictive alert platform designed to detect, monitor, and issue early warnings for landslide-prone regions.
